@@ -1,0 +1,6 @@
+title,description,location,skills_required,education,experience,relevance_score
+Data Scientist,"Work on ML models, analyze data, build predictive systems.","Bengaluru","Python; Machine Learning; Statistics","Masters in CS","2+ years","0.9"
+Software Engineer,"Develop and maintain web applications, write clean code.","Hyderabad","Java; Spring Boot; SQL","Bachelors in CS","1+ years","0.85"
+AI Researcher,"Research deep learning methods, publish papers, prototype models.","Delhi","Deep Learning; PyTorch; NLP","PhD in AI","3+ years","0.95"
+Business Analyst,"Analyze business processes, prepare reports, support decision making.","Mumbai","Excel; SQL; Communication","MBA","2+ years","0.8"
+Cloud Engineer,"Deploy and manage cloud infrastructure, ensure scalability.","Pune","AWS; Docker; Kubernetes","Bachelors in IT","2+ years","0.88"
